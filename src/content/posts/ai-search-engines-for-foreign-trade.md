@@ -2,7 +2,7 @@
 title: "AI搜索引擎有哪些？外贸人必须了解的6大平台"
 description: "ChatGPT、Perplexity、Google AI Overviews……AI搜索引擎已经不止一个。外贸企业做GEO，先搞清楚要优化哪些平台，这篇文章帮你逐一拆解。"
 pubDatetime: 2026-06-15T10:00:00+08:00
-modDatetime: 2026-07-14T23:52:34+08:00
+modDatetime: 2026-12-01T20:30:00+08:00
 heroImage: ''
 tags: ["geo-basics", "ai-platforms"]
 ---
@@ -92,7 +92,9 @@ tags: ["geo-basics", "ai-platforms"]
 | 🥉 观察 | Claude | 技术用户群体，学术/深度内容 |
 | 🥉 观察 | Grok | 暂时小众，但实时信息能力强 |
 
-**核心建议：** 先把Google AI Overviews和Perplexity做好，这两个平台覆盖了80%以上的AI搜索场景。同时注册Bing站长工具，因为ChatGPT和Copilot都依赖Bing的索引。
+**核心建议：** 先把 Google AI Overviews 和 Perplexity 做好——这两个平台对应外贸买家最主流的两个入口（Google 搜索页顶部摘要、主动提问式检索）。同时注册 Bing 站长工具，因为 ChatGPT 和 Copilot 都依赖 Bing 的索引。
+
+> 这张优先级表是按「外贸买家的实际入口 + 你自己能不能干预」排的，不是单纯按用户量排。各平台最新的份额与用户量数据、以及统计口径上容易踩的坑，集中写在 [Copilot、Claude、Gemini、Grok 该给谁做 GEO](/posts/copilot-claude-gemini-grok-geo-priority/) 里，那篇文章每季度复核一次。
 
 ---
 
