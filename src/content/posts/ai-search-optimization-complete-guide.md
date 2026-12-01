@@ -2,7 +2,7 @@
 title: "AI 搜索优化完全指南：2026 年外贸人必修课"
 description: "AI 搜索优化就是让 ChatGPT、Perplexity、Google AI Overviews 在回答时更愿意、更准确地引用你的内容。本文是 GoingGEO 的“AI 搜索优化”支柱页，系统拆解内容层、技术层、权威层三层框架，并给出外贸企业可落地的行动清单。"
 pubDatetime: 2026-08-29T09:00:00+08:00
-modDatetime: 2026-11-22T22:00:00+08:00
+modDatetime: 2026-12-01T21:20:00+08:00
 heroImage: ''
 tags: ["geo-basics", "ai-platforms"]
 ---
@@ -43,6 +43,8 @@ AI 搜索优化（常被称为 GEO，Generative Engine Optimization）是指：�
 - **社媒信号**：LinkedIn 等海外社媒的公司信息，作为品牌实体信号的补充。
 
 三层怎么分配精力？记住一个优先级：**内容层 > 技术层 > 权威层**。内容层是根本，没有好内容其他都白搭；技术层是门槛，决定 AI 抓不抓得到、抽不抽得准；权威层是放大器，让可信内容跑得更快。刚起步时，把 80% 精力放在内容层，剩下 20% 做基础技术配置，权威层靠时间累积。一句话记住三层：内容层决定「AI 用不用你」，技术层决定「AI 找不找得到你」，权威层决定「AI 信不信你」。
+
+还有一层容易被混淆的：**付费曝光**。AI 搜索里已经出现 Sponsored 位（Perplexity Pro 结果、Google AI Overviews 赞助位），它买的是「到达」，不是「被信任地引用」。自然引用与付费曝光怎么配比、什么阶段该花钱，见[AI 搜索广告 vs 自然引用](/posts/ai-search-ads-vs-organic-citation/)。
 
 ## 外贸企业的行动清单
 

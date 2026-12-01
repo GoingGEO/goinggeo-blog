@@ -2,7 +2,7 @@
 title: "外贸GEO怎么做？AI搜索获客从0到1实战指南"
 description: "外贸GEO实操入门：从零开始布局 AI 搜索获客的完整路径。不用懂算法，不用招技术团队，跟着做就能让你的公司在 ChatGPT、Perplexity 里被海外采购商找到。附第一步行动清单。"
 pubDatetime: 2026-06-29T09:00:00+08:00
-modDatetime: 2026-10-08T22:00:00+08:00
+modDatetime: 2026-12-01T21:20:00+08:00
 heroImage: ''
 tags: ["foreign-trade", "geo-basics", "ai-platforms"]
 ---
@@ -36,6 +36,8 @@ tags: ["foreign-trade", "geo-basics", "ai-platforms"]
 ## 第一步：搞清楚采购商在 AI 里问什么（第 1 周）
 
 不要猜。用这两个方法直接看到真实问题：
+
+> 补一个前提：采购商的问题不是并列的，它们分属不同采购阶段（找供应商、比参数、验证资质、谈条款、复购）。先分清意图，再分配精力——分类框架见[采购商搜索意图分析](/posts/buyer-search-intent-analysis/)。
 
 ### 方法一：用 Perplexity 反向调研
 
