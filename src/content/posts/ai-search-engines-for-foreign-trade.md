@@ -94,7 +94,7 @@ tags: ["geo-basics", "ai-platforms"]
 
 **核心建议：** 先把 Google AI Overviews 和 Perplexity 做好——这两个平台对应外贸买家最主流的两个入口（Google 搜索页顶部摘要、主动提问式检索）。同时注册 Bing 站长工具，因为 ChatGPT 和 Copilot 都依赖 Bing 的索引。
 
-> 这张优先级表是按「外贸买家的实际入口 + 你自己能不能干预」排的，不是单纯按用户量排。各平台最新的份额与用户量数据、以及统计口径上容易踩的坑，集中写在 [Copilot、Claude、Gemini、Grok 该给谁做 GEO](/posts/copilot-claude-gemini-grok-geo-priority/) 里，那篇文章每季度复核一次。
+> 这张优先级表是按「外贸买家的实际入口 + 你自己能不能干预」排的，不是单纯按用户量排。各平台最新的份额与用户量数据、以及统计口径上容易踩的坑，集中写在 [Copilot、Claude、Gemini、Grok 该给谁做 GEO](/posts/copilot-claude-gemini-grok-geo-priority/) 里，那篇文章每季度复核一次。如果你看到的份额数字和别处对不上，先读[这份口径失效复盘](/posts/ai-platform-share-data-caliber-failure/)——很可能是两个来源测的根本不是同一件事。
 
 ---
 

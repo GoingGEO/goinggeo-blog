@@ -63,6 +63,8 @@ tags: ["ai-platforms", "geo-basics", "content-strategy"]
 > **口径二：Similarweb 的「站点访问量」份额是另一套数字。** 2026 年 9 月口径下 ChatGPT 约 56.4%、Gemini 约 25.0%、Claude 约 9.6%、DeepSeek 约 3.4%、Grok 约 2.3%、Copilot 约 1.5%、Perplexity 约 0.9%（Similarweb，2026 年 10 月 12 日发布）；10 月更新中 Claude 升至约 11.5%。这与 StatCounter 的引流口径**不可混用，也不可相加**。
 >
 > **口径三：Graphite（基于 Similarweb 数据）的「会话量」份额。** 2026 年 9 月，ChatGPT 占六款主要 AI 聊天工具全球会话量的 81.2%（美国 80.7%），其余单款均未达 10%；六款产品当月全球会话总量约 760 亿次，同比增长 37%。这个口径与上面两套又不同，好处是它同时给出了总量基准。
+>
+> 本站对所有数据源的取舍规则、口径失效的判定标准，公开在[数据口径说明](/data-methodology/)。这次 10 月断裂的完整复盘（周度证据、四步判定法、自查清单）另写在[AI 平台份额数据为什么会突然「变脸」](/posts/ai-platform-share-data-caliber-failure/)。
 
 ---
 
